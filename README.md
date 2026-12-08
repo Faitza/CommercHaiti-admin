@@ -47,8 +47,10 @@ du produit (photo, prix, boutique, « RUPTURE DE STOCK » si le stock est à 0) 
 « Ouvrir dans l'app » (Android) et « Télécharger l'app ». Elle lit Supabase avec la clé anon
 (mêmes variables `VITE_SUPABASE_URL` / `VITE_SUPABASE_ANON_KEY`).
 
-Pour que le lien ouvre l'app **directement** (sans passer par cette page), ajouter
-`public/.well-known/assetlinks.json` avec l'empreinte SHA-256 de la clé de signature de l'app :
+Pour que le lien ouvre l'app **directement** (sans passer par cette page), le site publie
+`public/.well-known/assetlinks.json` avec l'empreinte SHA-256 de la clé de signature de l'app
+(aujourd'hui la clé debug du laptop de Faitza, qui signe aussi la release). Si le nom de pakè
+(`com.example.commerchaiti`) ou la clé de signature change (Play Store), mettre ce fichier à jour :
 ```json
 [{
   "relation": ["delegate_permission/common.handle_all_urls"],

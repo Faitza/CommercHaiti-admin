@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.example.commerchaiti",
+      "sha256_cert_fingerprints": [
+        "E2:05:A9:2F:46:68:4E:2B:D3:1E:78:F3:0B:26:02:13:14:24:F9:A8:7A:D0:6E:EB:8A:4C:1F:8E:71:3B:93:08"
+      ]
+    }
+  }
+]
