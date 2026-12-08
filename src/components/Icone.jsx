@@ -6,6 +6,7 @@ const TRACES = {
   clients: 'M9 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM2 20v-1a5 5 0 0 1 5-5h0a5 5 0 0 1 5 5v1M21 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zM14 14.5A5 5 0 0 1 22 19v1',
   commandes: 'M21 8l-9-5-9 5v8l9 5 9-5zM3 8l9 5 9-5M12 13v8',
   produits: 'M6 7h12l1 14H5zM9 7V5a3 3 0 0 1 6 0v2',
+  abonnement: 'M3 6h18v12H3zM3 10h18M7 15h4',
   rapports: 'M4 20V10M10 20V4M16 20v-7M22 20H2',
   menu: 'M3 6h18M3 12h18M3 18h18',
   fermer: 'M6 6l12 12M18 6L6 18',

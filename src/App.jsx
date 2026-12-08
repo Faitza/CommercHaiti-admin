@@ -9,6 +9,7 @@ import Comptes from './pages/Comptes'
 import Commandes from './pages/Commandes'
 import Produits from './pages/Produits'
 import Rapports from './pages/Rapports'
+import Abonnements from './pages/Abonnements'
 
 // Toutes les pages sauf /login exigent un admin connecté.
 function Protege({ children }) {
@@ -30,6 +31,7 @@ export default function App() {
       <Route path="/commandes" element={<Protege><Commandes /></Protege>} />
       <Route path="/produits" element={<Protege><Produits /></Protege>} />
       <Route path="/rapports" element={<Protege><Rapports /></Protege>} />
+      <Route path="/abonnements" element={<Protege><Abonnements /></Protege>} />
       <Route path="*" element={<Navigate to="/dashboard" replace />} />
     </Routes>
   )
