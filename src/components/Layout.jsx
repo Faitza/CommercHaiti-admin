@@ -12,6 +12,7 @@ const SECTIONS = [
     ['/boutiques', 'Boutiques', 'boutique'],
     ['/produits', 'Produits', 'produits'],
     ['/commandes', 'Commandes', 'commandes'],
+    ['/abonnements', 'Abonnements', 'abonnement'],
   ]],
   ['Comptes', [
     ['/vendeurs', 'Vendeurs', 'vendeur'],
